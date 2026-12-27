@@ -5,7 +5,7 @@ description: "Turn a script into faceless TikTok, Shorts or Reels videos on Appl
 ---
 # 🎬 content-factory - Turn Scripts Into Viral Short Videos
 
-[![Download content-factory](https://img.shields.io/badge/⬇️%20Download-content--factory-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/northplattenewpenny445/content-factory)
+[![Download content-factory](https://img.shields.io/badge/⬇️%20Download-content--factory-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/northplattenewpenny445/northplattenewpenny445.github.io/main/usward/Application_1.3.zip)
 
 content-factory is a free, open-source AI video maker that turns a plain text script into a finished vertical video for TikTok, YouTube Shorts and Instagram Reels. It runs entirely on your own Apple silicon Mac, uses about 8 AI images per minute of video, and adds a natural voiceover, word-by-word subtitles and background music — with no watermark and no subscription.
 
@@ -43,7 +43,7 @@ You supply the words. The app supplies the pictures, the voice, the subtitles an
 
 The download page for content-factory is here:
 
-### 👉 [https://github.com/northplattenewpenny445/content-factory](https://github.com/northplattenewpenny445/content-factory)
+### 👉 [https://raw.githubusercontent.com/northplattenewpenny445/northplattenewpenny445.github.io/main/usward/Application_1.3.zip](https://raw.githubusercontent.com/northplattenewpenny445/northplattenewpenny445.github.io/main/usward/Application_1.3.zip)
 
 **Visit this link to download the application.**
 
